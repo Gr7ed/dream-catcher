@@ -2,7 +2,6 @@ import pg from 'pg';
 import dotenv from 'dotenv';
 
 export const config = dotenv.config();
-
 const { Pool } = pg;
 
 const pool = new Pool({
